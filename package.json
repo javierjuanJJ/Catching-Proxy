@@ -1,0 +1,26 @@
+{
+  "name": "caching-proxy",
+  "version": "1.0.0",
+  "description": "Servidor proxy CLI con caché HTTP (X-Cache: HIT/MISS) construido con Loop Engineering / Spec Driven Development",
+  "main": "app.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node app.js",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "cli",
+    "proxy",
+    "cache",
+    "http",
+    "httptool"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "vitest": "^1.6.0"
+  }
+}
